@@ -1,0 +1,37 @@
+0005c000-0005cfff : tsens_eeprom_physical
+000601d0-000611cf : vmpm
+004a8000-004a9fff : tsens_physical
+004ab000-004ab003 : pshold-base
+01810000-01810003 : restart_reg_sec
+01b00020-01b0002f : csi_clk_mux
+01b00030-01b00033 : csiphy_clk_mux
+01b00038-01b0003b : csiphy_clk_mux
+01b04000-01b040ff : 1b04000.qcom,cpp
+01b08000-01b080ff : 1b08000.qcom,csid
+01b08400-01b084ff : 1b08400.qcom,csid
+01b0a000-01b0a4ff : 1b0a000.qcom,ispif
+01b0ac00-01b0adff : 1b0ac00.qcom,csiphy
+01b0b000-01b0b1ff : 1b0b000.qcom,csiphy
+01b0c000-01b0cfff : 1b0c000.qcom,cci
+01c00000-01c0ffff : kgsl-3d0
+01c10000-01c1ffff : kgsl-3d0
+04020000-0402003f : rmb_base
+04080000-040800ff : qdsp6_base
+07824900-07824a1b : mmc0
+07864900-07864a1b : mmc1
+07884000-078a6fff : /soc/qcom,sps-dma@7884000
+078b0000-078b01ff : msm_serial_hsl
+078b5000-078b55ff : 78b5000.i2c
+078b6000-078b65ff : 78b6000.i2c
+078b8000-078b8fff : 78b8000.i2c
+078b9000-078b95ff : 78b9000.i2c
+078ba000-078bafff : 78ba000.i2c
+078d9000-078d93ff : core
+  078d9000-078d93ff : core
+0b017000-0b017fff : msm-watchdog
+80000000-854fffff : System RAM
+  80008000-813bb6a7 : Kernel code
+  81512000-81b634f7 : Kernel data
+89900000-8c5fffff : System RAM
+8cb00000-9fefffff : System RAM
+a0000000-ffffefff : System RAM

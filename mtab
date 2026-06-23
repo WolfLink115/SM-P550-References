@@ -1,0 +1,11 @@
+rootfs / rootfs rw,seclabel 0 0
+tmpfs /dev tmpfs rw,seclabel,nosuid,noatime,size=981448k,nr_inodes=156134,mode=755 0 0
+devpts /dev/pts devpts rw,seclabel,noatime,mode=600 0 0
+proc /proc proc rw,noatime,gid=3009,hidepid=2 0 0
+sysfs /sys sysfs rw,seclabel,noatime 0 0
+selinuxfs /sys/fs/selinux selinuxfs rw,noatime 0 0
+none /acct cgroup rw,noatime,cpuacct 0 0
+tmpfs /tmp tmpfs rw,seclabel,noatime,size=981448k,nr_inodes=156134 0 0
+adb /dev/usb-ffs/adb functionfs rw,noatime 0 0
+/dev/block/mmcblk0p28 /data ext4 rw,seclabel,nosuid,nodev,noatime,nodiratime,data=ordered 0 0
+/dev/block/mmcblk0p26 /cache ext4 rw,seclabel,noatime,data=ordered 0 0

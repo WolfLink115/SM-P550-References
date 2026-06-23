@@ -1,0 +1,32 @@
+[0] welcome to lk
+
+[10] platform_init()
+[10] target_init()
+[50] MMC card: 400073 (0.0, 02 2009), manufacturer: 11, OEM: 100, capacity: 15758000128 bytes
+[60] SDHC Running in HS200 mode
+[110] Done initialization of the card
+[120] lk2nd_init()
+[120] Booted @ 0x80008000, r0=0x0, r1=0x0, r2=0x81e00000
+[130] Found valid DTB with 20247 bytes total
+[130] Command line from previous bootloader: lk2nd androidboot.sec_atd.tty=/dev/ttyHSL0 loglevel=4 sec_log=0x100000@0xafe00008 sec_dbg=0x80000@0xaff00008 androidboot.revision=7 androidboot.warranty_bit=1 androidboot.bootloader=P550XXU1CQL1 lpm_levels.sleep_disabled=1 fg_reset=0 androidboot.boot_recovery=0 sec_debug.reset_reason=0x5 pmic_info=4 androidboot.debug_level=0x4f4c sec_debug.enable=0 sec_debug.enable_user=0 androidboot.cp_debug_level=0x55FF sec_debug.enable_cp_debug=0 vmalloc=340M cordon=531de635e71b3a105a501401dbe345e8 connie=SM-P550_OPEN_EUR_1d2ef54eb6a833f389b4f0f85c2b78f2 androidboot.security_mode=1526595584 androidboot.emmc=true androidboot.serialno=3d7432c41a8daaa7 androidboot.baseband=apq lcd_id=0x5d8810 mdss_mdp.panel=1:dsi:0:ss_dsi_panel_S6D7AA0_LTL101AT01_WXGA:1:none
+[210] Detected device: Samsung Galaxy Tab A 9.7 WiFi/S Pen (SM-P550) (compatible: samsung,gt5note10wifi)
+[210] Unexpected DTB selected by bootloader, need to override
+[220] keys: 1 keymap overrides applied
+[230] MDP continuous splash detected: pipe RGB_0, base: 0x8e000000, stride: 2304, src: 768x1024 (0,0), img: 768x1024, out: 768x1024 (0,0), format: 0x2243f (bpp: 3)
+[250] Display refresh: cmd mode: 0, auto refresh: 0 (sel: 0x1f20)
+[260] fastboot_init()
+[360] USB init ept @ 0x8f68c000
+[380] udc_start()
+[390] SCM call: 0x84000000 failed with :ffffffff
+[490] -- reset --
+[490] -- portchange --
+[600] -- reset --
+[600] -- portchange --
+[730] fastboot: processing commands
+[800] fastboot: getvar:product
+[1300] fastboot: getvar:version-bootloader
+[1800] fastboot: getvar:serialno
+[2300] fastboot: getvar:secure
+[14150] fastboot: oem lk_log
+[17890] fastboot: oem help
+[26970] fastboot: oem log

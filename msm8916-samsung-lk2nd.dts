@@ -1,0 +1,974 @@
+/dts-v1/;
+
+/ {
+	#address-cells = <0x02>;
+	#size-cells = <0x02>;
+	model = "msm8916-samsung";
+	qcom,msm-id = <0xce 0x00 0xf7 0x00>;
+	qcom,board-id = <0xce08ff01 0x00 0xce08ff01 0x01 0xce08ff01 0x02 0xce08ff01 0x03 0xce08ff01 0x04 0xce08ff01 0x05 0xce08ff01 0x06 0xce08ff01 0x07 0xce08ff01 0x08 0xce08ff01 0x09 0xce08ff01 0x0b 0xf708ff01 0x07>;
+
+	chosen {
+	};
+
+	memory@80000000 {
+		device_type = "memory";
+		reg = <0x00 0x80000000 0x00 0x00>;
+	};
+
+	lk2nd {
+
+		gt58lte-aus {
+			model = "Samsung Galaxy Tab A 8.0 2015 (SM-T355Y)";
+			compatible = "samsung,gt58lte-aus\0samsung,gt58";
+			lk2nd,match-bootloader = "T355Y*";
+			lk2nd,dtb-files = "msm8916-samsung-gt58";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x00>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		on7lte-kor {
+			model = "Samsung Galaxy On7 2015 (SM-G600S)";
+			compatible = "samsung,on7lte-kor\0samsung,on7";
+			lk2nd,match-bootloader = "G600S*";
+			lk2nd,dtb-files = "msm8916-samsung-on7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x00>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		a3u-eur {
+			model = "Samsung Galaxy A3U (SM-A300FU)";
+			compatible = "samsung,a3u-eur\0samsung,a3";
+			lk2nd,match-bootloader = "A300FU*";
+			lk2nd,dtb-files = "msm8916-samsung-a3u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		a3lte {
+			model = "Samsung Galaxy A3 (SM-A300F)";
+			compatible = "samsung,a3lte\0samsung,a3u-eur\0samsung,a3";
+			lk2nd,match-bootloader = "A300F*";
+			lk2nd,dtb-files = "msm8916-samsung-a3u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		a5u-canbmc {
+			model = "Samsung Galaxy A5U (SM-A500W)";
+			compatible = "samsung,a5u-canbmc\0samsung,a5";
+			lk2nd,match-bootloader = "A500W*";
+			lk2nd,dtb-files = "msm8916-samsung-a5u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+		};
+
+		a5u-eur {
+			model = "Samsung Galaxy A5U (SM-A500FU)";
+			compatible = "samsung,a5u-eur\0samsung,a5";
+			lk2nd,match-bootloader = "A500FU*";
+			lk2nd,dtb-files = "msm8916-samsung-a5u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+		};
+
+		coreprimelte {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360F)";
+			compatible = "samsung,coreprimelte\0samsung,rossa";
+			lk2nd,match-bootloader = "G360F*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+			};
+		};
+
+		coreprimelteub {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360M)";
+			compatible = "samsung,coreprimelte\0samsung,rossa";
+			lk2nd,match-bootloader = "G360M*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+			};
+		};
+
+		gt58lte {
+			model = "Samsung Galaxy Tab A 8.0 (LTE, SM-T355)";
+			compatible = "samsung,gt58lte\0samsung,gt58";
+			lk2nd,match-bootloader = "T355*";
+			lk2nd,dtb-files = "msm8916-samsung-gt58";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		j3ltezt {
+			model = "Samsung Galaxy J3 2016 (SM-J320YZ)";
+			compatible = "samsung,j3ltetw";
+			lk2nd,match-bootloader = "J320YZ*";
+			lk2nd,dtb-files = "msm8916-samsung-j3ltetw";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x00 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x01 0x06>;
+			};
+		};
+
+		j5ltezm {
+			model = "Samsung Galaxy J5 2015 (SM-J5008)";
+			compatible = "samsung,j5ltechn\0samsung,j5";
+			lk2nd,match-bootloader = "J5008*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		rossaltedv {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360GD)";
+			compatible = "samsung,rossaltexsa\0samsung,rossa";
+			lk2nd,match-bootloader = "G360GD*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x01>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+			};
+		};
+
+		coreprimeltevzw {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360V)";
+			compatible = "samsung,coreprimeltevzw\0samsung,rossa";
+			lk2nd,match-bootloader = "G360V*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x02>;
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798D_BV045WVM_WVGA {
+					compatible = "samsung,sc7798d-bv045wvm";
+				};
+			};
+		};
+
+		gprimeltecan {
+			model = "Samsung Galaxy Grand Prime (SM-G530W)";
+			compatible = "samsung,gprimeltecan";
+			lk2nd,match-bootloader = "G530W*";
+			lk2nd,dtb-files = "msm8916-samsung-gprimeltecan";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x02>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,gprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8389C_GH9607501A_QHD {
+					compatible = "samsung,hx8389c-gh9607501a";
+				};
+
+				ss_dsi_panel_S6D78A0_GH9607501A_QHD {
+					compatible = "samsung,s6d78a0-gh9607501a";
+				};
+			};
+		};
+
+		grandprimelte {
+			model = "Samsung Galaxy Grand Prime (SM-G530FZ)";
+			compatible = "samsung,grandprimelte\0samsung,gprimeltecan";
+			lk2nd,match-bootloader = "G530FZ*";
+			lk2nd,dtb-files = "msm8916-samsung-grandprimelte";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x02>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,gprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8389C_GH9607501A_QHD {
+					compatible = "samsung,hx8389c-gh9607501a";
+				};
+
+				ss_dsi_panel_S6D78A0_GH9607501A_QHD {
+					compatible = "samsung,s6d78a0-gh9607501a";
+				};
+			};
+		};
+
+		heatqlte {
+			model = "Samsung Galaxy Ace 4 (SM-G357FZ)";
+			compatible = "samsung,heatqlte";
+			lk2nd,match-bootloader = "G357FZ*";
+			lk2nd,dtb-files = "msm8916-samsung-heatqlte";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x02>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+		};
+
+		a3ltezt {
+			model = "Samsung Galaxy A3 (SM-A300YZ)";
+			compatible = "samsung,a3ltezt\0samsung,a3u-eur\0samsung,a3";
+			lk2nd,match-bootloader = "A300YZ*";
+			lk2nd,dtb-files = "msm8916-samsung-a3u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		gprimelteusc {
+			model = "Samsung Galaxy Grand Prime (SM-G530R4)";
+			compatible = "samsung,gprimelteusc";
+			lk2nd,match-bootloader = "G530R4*";
+			lk2nd,dtb-files = "msm8916-samsung-gprimelteusc";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,gprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8389C_GH9607501A_QHD {
+					compatible = "samsung,hx8389c-gh9607501a";
+				};
+
+				ss_dsi_panel_S6D78A0_GH9607501A_QHD {
+					compatible = "samsung,s6d78a0-gh9607501a";
+				};
+			};
+		};
+
+		serranovelte {
+			model = "Samsung Galaxy S4 Mini Value Edition";
+			compatible = "samsung,serranovelte\0samsung,serranove";
+			lk2nd,match-bootloader = "I9195I*";
+			lk2nd,dtb-files = "msm8916-samsung-serranove";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		j3xprolte-chnopen {
+			model = "Samsung Galaxy J3 Pro (SM-J3110)";
+			compatible = "samsung,j3xprolte-chnopen\0samsung,j3xpro";
+			lk2nd,match-bootloader = "J3110*";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x00 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x01 0x06>;
+			};
+		};
+
+		j3xprolte-chnctc {
+			model = "Samsung Galaxy J3 Pro (SM-J3119)";
+			compatible = "samsung,j3xprolte-chnctc\0samsung,j3xpro";
+			lk2nd,match-bootloader = "J3119*";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x00 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x01 0x06>;
+			};
+		};
+
+		j5xltecmcc {
+			model = "Samsung Galaxy J5 2016 (SM-J5108)";
+			compatible = "samsung,j5xltecmc\0samsung,j5x";
+			lk2nd,match-bootloader = "J5108*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		on7lte-chn {
+			model = "Samsung Galaxy On7 2015 (SM-G6000)";
+			compatible = "samsung,on7lte-chn\0samsung,on7";
+			lk2nd,match-bootloader = "G6000*";
+			lk2nd,dtb-files = "msm8916-samsung-on7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		on7lte-swa {
+			model = "Samsung Galaxy On7 2015 (SM-G600FY)";
+			compatible = "samsung,on7lte-swa\0samsung,on7";
+			lk2nd,match-bootloader = "G600FY*";
+			lk2nd,dtb-files = "msm8916-samsung-on7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		rossaltezt {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360GZT)";
+			compatible = "samsung,rossaltexsa\0samsung,rossa";
+			lk2nd,match-bootloader = "G360GZT*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x03>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+			};
+		};
+
+		e5ltexx {
+			model = "Samsung Galaxy E5 (SM-E500F)";
+			compatible = "samsung,e5ltexx\0samsung,e5";
+			lk2nd,match-bootloader = "E500F*";
+			lk2nd,dtb-files = "msm8916-samsung-e5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+		};
+
+		j5xnltedx {
+			model = "Samsung Galaxy J5 2016 (SM-J510GN)";
+			compatible = "samsung,j5xnlte\0samsung,j5x";
+			lk2nd,match-bootloader = "J510GN*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5xnltejv {
+			model = "Samsung Galaxy J5 2016 (SM-J510F)";
+			compatible = "samsung,j5xnlte\0samsung,j5x";
+			lk2nd,match-bootloader = "J510F*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5xnltelgt {
+			model = "Samsung Galaxy J5 2016 (SM-J510L)";
+			compatible = "samsung,j5xnlte\0samsung,j5x";
+			lk2nd,match-bootloader = "J510L*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5xnlteub {
+			model = "Samsung Galaxy J5 2016 (SM-J510MN)";
+			compatible = "samsung,j5xnlte\0samsung,j5x";
+			lk2nd,match-bootloader = "J510MN*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5xnltezt {
+			model = "Samsung Galaxy J5 2016 (SM-J510UN)";
+			compatible = "samsung,j5xnlte\0samsung,j5x";
+			lk2nd,match-bootloader = "J510UN*";
+			lk2nd,dtb-files = "msm8916-samsung-j5x";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		grandmaxlteub {
+			model = "Samsung Galaxy Grand Max (SM-G720AX)";
+			compatible = "samsung,grandmaxlteub\0samsung,grandmax";
+			lk2nd,match-bootloader = "G720AX*";
+			lk2nd,dtb-files = "msm8916-samsung-grandmax";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		grandmaxltezc {
+			model = "Samsung Galaxy Grand Max (SM-G7200)";
+			compatible = "samsung,grandmaxltechn\0samsung,grandmax";
+			lk2nd,match-bootloader = "G7200*";
+			lk2nd,dtb-files = "msm8916-samsung-grandmax";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x04>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j3lte-chnctc {
+			model = "Samsung Galaxy J3 2016 (SM-J320YZ)";
+			compatible = "samsung,j3lte-chnctc";
+			lk2nd,match-bootloader = "J3109*";
+			lk2nd,dtb-files = "msm8916-samsung-j3ltetw";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x00 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x01 0x06>;
+			};
+		};
+
+		j5ltedx {
+			model = "Samsung Galaxy J5 2015 (SM-J500G)";
+			compatible = "samsung,j5ltedx\0samsung,j5";
+			lk2nd,match-bootloader = "J500G*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5lteub {
+			model = "Samsung Galaxy J5 2015 (SM-J500M)";
+			compatible = "samsung,j5lteub\0samsung,j5";
+			lk2nd,match-bootloader = "J500M*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5nltexx {
+			model = "Samsung Galaxy J5 2015 (SM-J500FN)";
+			compatible = "samsung,j5nltexx\0samsung,j5";
+			lk2nd,match-bootloader = "J500FN*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5ltexx {
+			model = "Samsung Galaxy J5 2015 (SM-J500F)";
+			compatible = "samsung,j5ltexx\0samsung,j5";
+			lk2nd,match-bootloader = "J500F*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		j5ltezt {
+			model = "Samsung Galaxy J5 2015 (SM-J5007)";
+			compatible = "samsung,j5ltezt\0samsung,j5";
+			lk2nd,match-bootloader = "J5007*";
+			lk2nd,dtb-files = "msm8916-samsung-j5";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x05>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x69 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x6a 0x06>;
+			};
+		};
+
+		cprimeltetmo {
+			model = "Samsung Galaxy Core Prime LTE (SM-G360T)";
+			compatible = "samsung,cprimeltetmo\0samsung,rossa";
+			lk2nd,match-bootloader = "G360T*";
+			lk2nd,dtb-files = "msm8916-samsung-rossa";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x06>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,cprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8369B_BV045WVM_WVGA {
+					compatible = "samsung,hx8369b-bv045wvm";
+				};
+
+				ss_dsi_panel_SC7798A_BV045WVM_WVGA {
+					compatible = "samsung,sc7798a-bv045wvm";
+				};
+			};
+		};
+
+		e7ltexx {
+			model = "Samsung Galaxy E7 (SM-E700F)";
+			compatible = "samsung,e7ltexx\0samsung,e7";
+			lk2nd,match-bootloader = "E700F*";
+			lk2nd,dtb-files = "msm8916-samsung-e7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x06>;
+
+			panel {
+				compatible = "samsung,e7-panel\0lk2nd,panel";
+
+				ss_dsi_panel_EA8061_HD {
+					compatible = "samsung,ea8061-ams549bu19";
+				};
+
+				ss_dsi_panel_EA8061_ID400418_HD {
+					compatible = "samsung,ea8061-ams549bu19-id400418";
+				};
+			};
+		};
+
+		e7ltezc {
+			model = "Samsung Galaxy E7 (SM-E7000)";
+			compatible = "samsung,e7ltechn\0samsung,e7";
+			lk2nd,match-bootloader = "E7000ZC*";
+			lk2nd,dtb-files = "msm8916-samsung-e7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x06>;
+
+			panel {
+				compatible = "samsung,e7-panel\0lk2nd,panel";
+
+				ss_dsi_panel_EA8061_HD {
+					compatible = "samsung,ea8061-ams549bu19";
+				};
+
+				ss_dsi_panel_EA8061_ID400418_HD {
+					compatible = "samsung,ea8061-ams549bu19-id400418";
+				};
+			};
+		};
+
+		e7ltezs {
+			model = "Samsung Galaxy E7 (SM-E7000)";
+			compatible = "samsung,e7ltehktw\0samsung,e7";
+			lk2nd,match-bootloader = "E7000ZS*";
+			lk2nd,dtb-files = "msm8916-samsung-e7";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x06>;
+
+			panel {
+				compatible = "samsung,e7-panel\0lk2nd,panel";
+
+				ss_dsi_panel_EA8061_HD {
+					compatible = "samsung,ea8061-ams549bu19";
+				};
+
+				ss_dsi_panel_EA8061_ID400418_HD {
+					compatible = "samsung,ea8061-ams549bu19-id400418";
+				};
+			};
+		};
+
+		gt58ltebmc {
+			model = "Samsung Galaxy Tab A 8.0 2015 (SM-T357W)";
+			compatible = "samsung,gt58ltebmc\0samsung,gt58";
+			lk2nd,match-bootloader = "T357W*";
+			lk2nd,dtb-files = "msm8916-samsung-gt58";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x06>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		gt510lte {
+			model = "Samsung Galaxy Tab A 9.7 2015 (LTE, SM-T555)";
+			compatible = "samsung,gt510lte\0samsung,gt510";
+			lk2nd,match-bootloader = "T555*";
+			lk2nd,dtb-files = "msm8916-samsung-gt510";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x07>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		gt5note10wifi {
+			model = "Samsung Galaxy Tab A 9.7 WiFi/S Pen (SM-P550)";
+			compatible = "samsung,gt5note10wifi\0samsung,gt510wifi\0qcom,apq8016";
+			lk2nd,match-bootloader = "P550*";
+			lk2nd,dtb-files = "msm8916-samsung-gt510";
+			qcom,msm-id = <0xf7 0x00>;
+			qcom,board-id = <0xf708ff01 0x07>;
+
+			gpio-keys {
+				compatible = "gpio-keys";
+
+				home {
+					lk2nd,code = <0x122>;
+					gpios = <0x47494f01 0x6d 0x11>;
+				};
+			};
+		};
+
+		a5lte {
+			model = "Samsung Galaxy A5 (SM-A500F)";
+			compatible = "samsung,a5lte\0samsung,a5u-eur\0samsung,a5";
+			lk2nd,match-bootloader = "A500F*";
+			lk2nd,dtb-files = "msm8916-samsung-a5u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x08>;
+		};
+
+		g5108q {
+			model = "Samsung Galaxy Core Max (SM-G5108Q)";
+			compatible = "samsung,g5108q";
+			lk2nd,match-bootloader = "G5108Q*";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x08>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x14>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+		};
+
+		fortunalteub {
+			model = "Samsung Galaxy Grand Prime (SM-G530M)";
+			compatible = "samsung,fortunalte";
+			lk2nd,match-bootloader = "G530M*";
+			lk2nd,dtb-files = "msm8216-samsung-fortuna3g";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x09>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+
+			panel {
+				compatible = "samsung,gprime-panel\0lk2nd,panel";
+
+				ss_dsi_panel_HX8389C_GH9607501A_QHD {
+					compatible = "samsung,hx8389c-gh9607501a";
+				};
+
+				ss_dsi_panel_S6D78A0_GH9607501A_QHD {
+					compatible = "samsung,s6d78a0-gh9607501a";
+				};
+			};
+		};
+
+		a5ltechn {
+			model = "Samsung Galaxy A5 (SM-A5000)";
+			compatible = "samsung,a5ltechn\0samsung,a5u-eur\0samsung,a5";
+			lk2nd,match-bootloader = "A5000*";
+			lk2nd,dtb-files = "msm8916-samsung-a5u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x0b>;
+		};
+
+		a5ltezt {
+			model = "Samsung Galaxy A5 (SM-A500YZ)";
+			compatible = "samsung,a5ltezt\0samsung,a5u-eur\0samsung,a5";
+			lk2nd,match-bootloader = "A500YZ*";
+			lk2nd,dtb-files = "msm8916-samsung-a5u-eur";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x0b>;
+		};
+
+		fortunaltezt {
+			model = "Samsung Galaxy Grand Prime (SM-G530Y)";
+			compatible = "samsung,fortunaltezt";
+			lk2nd,match-bootloader = "G530Y*";
+			lk2nd,dtb-files = "msm8916-samsung-fortunaltezt";
+			qcom,msm-id = <0xce 0x00>;
+			qcom,board-id = <0xce08ff01 0x0b>;
+
+			muic-reset {
+				compatible = "samsung,muic-reset";
+				i2c-reg = <0x25>;
+				i2c-sda-gpios = <0x47494f01 0x02 0x06>;
+				i2c-scl-gpios = <0x47494f01 0x03 0x06>;
+			};
+		};
+	};
+
+	lk2nd-hw {
+
+		gpio-tlmm {
+			compatible = "lk2nd,gpio";
+			gpio-controller;
+			#gpio-cells = <0x02>;
+			phandle = <0x47494f01>;
+		};
+	};
+};

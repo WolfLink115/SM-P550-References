@@ -1,0 +1,81 @@
+           CPU0       CPU1       CPU2       CPU3       
+ 20:     156752      81540      89786      83187       GIC  arch_timer
+ 35:          0          0          0          0       GIC  apps_wdog_bark
+ 39:          0          0          0          0       GIC  arch_mem_timer
+ 47:         12          0          0          0       GIC  cpr
+ 56:          0          0          0          0       GIC  modem
+ 57:          0          0          0          0       GIC  qcom,smd-modem
+ 58:          0          0          0          0       GIC  qcom,smsm-modem
+ 59:          0          0          0          0       GIC  smp2p
+ 65:          0          0          0          0       GIC  kgsl-3d0
+ 75:          0          0          0          0       GIC  msm_iommu_global_cfg_irq, msm_iommu_global_cfg_irq
+ 76:          0          0          0          0       GIC  msm_vidc
+ 82:       2207          0          0          0       GIC  cci
+ 83:          0          0          0          0       GIC  csid
+ 84:          0          0          0          0       GIC  csid
+102:          0          0          0          0       GIC  msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq, msm_iommu_secure_irq
+104:         67          0          0          0       GIC  MDSS
+110:          0          0          0          0       GIC  csiphy
+111:          0          0          0          0       GIC  csiphy
+127:          0          0          0          0       GIC  i2c-msm-v2-irq
+128:         13          0          0          0       GIC  i2c-msm-v2-irq
+130:          0          0          0          0       GIC  i2c-msm-v2-irq
+131:       6592          0          0          0       GIC  i2c-msm-v2-irq
+132:          0          0          0          0       GIC  i2c-msm-v2-irq
+155:        734          0          0          0       GIC  mmc0
+157:          0          0          0          0       GIC  mmc1
+166:        327          0          0          0       GIC  msm_otg, msm_hsusb
+170:          1          0          0          0       GIC  7824900.sdhci
+172:          0          0          0          0       GIC  msm_otg
+174:          0          0          0          0       GIC  qcom,smd-wcnss
+175:          0          0          0          0       GIC  smp2p
+176:          0          0          0          0       GIC  qcom,smsm-wcnss
+181:          0          0          0          0       GIC  wcnss
+200:        606          0          0          0       GIC  qcom,smd-rpm
+203:          0          0          0          0       GIC  601d0.qcom,mpm
+216:          0          0          0          0       GIC  tsens_interrupt
+222:          0          0          0          0       GIC  200f000.qcom,spmi
+239:          0          0          0          0       GIC  sps
+240:         23          0          0          0       GIC  1000000.pinctrl
+253:          2          0          0          0       GIC  7864900.sdhci
+270:        487          0          0          0       GIC  sps
+273:          0          0          0          0       GIC  msm_iommu_secure_irq
+274:          0          0          0          0       GIC  msm_iommu_secure_irq
+290:          0          0          0          0  msm_tlmm_irq  7864900.sdhci cd
+291:          0          0          0          0  qpnp-int  qpnp_kpdpwr_status
+292:          0          0          0          0  qpnp-int  qpnp_resin_status
+294:          0          0          0          0  qpnp-int  qpnp_kpdpwr_resin_bark
+295:          0          0          0          0  qpnp-int  qpnp_rtc_alarm
+297:          0          0          0          0  qpnp-int  pm8916_tz
+299:          0          0          0          0  qpnp-int  qpnp_adc_tm_high_interrupt
+300:          0          0          0          0  qpnp-int  qpnp_adc_tm_low_interrupt
+330:          0          0          0          0  msm_tlmm_irq  flip_cover
+331:          0          0          0          0  msm_tlmm_irq  k2hh_accel
+332:         20          0          0          0  msm_tlmm_irq  atmel_mxt_1664t
+333:          0          0          0          0  msm_tlmm_irq  max77849-irq
+337:          0          0          0          0  max77849  bypass-irq
+342:          0          0          0          0  max77849  chgin-irq
+343:          0          0          0          0  max77849  muic-adc
+347:          0          0          0          0  max77849  muic-chgtype
+351:          0          0          0          0  max77849  muic-vbvolt
+455:          2          0          0          0  msm_tlmm_irq  esd_recovery
+456:          0          0          0          0  msm_tlmm_irq  fuelgauge-irq
+457:          0          0          0          0  msm_tlmm_irq  sx9500_wifi_irq
+458:          0          0          0          0  smp2p_gpio  modem
+459:          0          0          0          0  smp2p_gpio  error_ready_interrupt
+460:          0          0          0          0  smp2p_gpio  modem
+461:          0          0          0          0  smp2p_gpio  modem
+490:          0          0          0          0  smp2p_gpio  wcnss
+491:          0          0          0          0  smp2p_gpio  error_ready_interrupt
+492:          0          0          0          0  smp2p_gpio  wcnss
+493:          0          0          0          0  smp2p_gpio  wcnss
+522:          0          0          0          0  msm_tlmm_irq  home_key
+523:          0          0          0          0  msm_tlmm_irq  volume_up
+IPI0:          0          0          0          0  CPU wakeup interrupts
+IPI1:          0          0          0          0  Timer broadcast interrupts
+IPI2:        617       6837       1427       1415  Rescheduling interrupts
+IPI3:         15         47         55         52  Function call interrupts
+IPI4:          4         33         27         24  Single function call interrupts
+IPI5:          0          0          0          0  CPU stop interrupts
+IPI6:          0          0          0          0  CPU backtrace
+Err:          0

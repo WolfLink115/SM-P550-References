@@ -1,0 +1,7 @@
+/dev/block/mmcblk0p28 /data ext4 rw 0 0
+/dev/block/mmcblk0p26 /cache ext4 rw 0 0
+/dev/block/mmcblk0p25 /system ext4 rw 0 0
+/dev/block/mmcblk0p2 /modem vfat rw 0 0
+/dev/block/mmcblk0p1 /firmware vfat rw 0 0
+ /external_sd auto rw 0 0
+ /usb-otg auto rw 0 0
